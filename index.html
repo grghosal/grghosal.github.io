@@ -49,6 +49,55 @@
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
               <td style="padding:16px;width:20%;vertical-align:middle">
+                <img src="images/ChangingWorldFig.png" alt="Facts seen in chronological versus shuffled order lead to different learned representations, and so to different effects of a later edit" width="280" height="124">
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:middle">
+                <a href="https://arxiv.org/abs/2612.10737">
+                  <span class="papertitle">What Does a Model Learn from a Changing World?</span>
+                </a>
+                <br>
+                <strong>Gaurav R. Ghosal</strong>, <a href="https://www.cs.cmu.edu/~aditirag">Aditi Raghunathan</a>
+                <br>
+                <em>arXiv preprint</em>, 2026
+                <p>Many facts a model memorizes change over time in predictable ways: some stay constant (persistence), some evolve in a fixed sequence (succession), and some change together (co-movement). We study how seeing facts change during training shapes a model's <em>factual world model</em>, the regularities it preserves when it is later updated. The order of observation matters: in chronological order, models learn succession, but an update to one fact spreads little to related facts; with shuffled data, as in standard pretraining, models instead learn co-movement, so an update to one fact spreads to the others that change with it.</p>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:20%;vertical-align:middle">
+                <img src="images/NULLsFig.png" alt="NULLs overview: during training, source-specific knowledge goes to sink neurons; at deployment, a source is unlearned by switching off its sink" width="280" height="77">
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:middle">
+                <a href="https://arxiv.org/abs/2606.13873">
+                  <span class="papertitle">Natively Unlearnable Large Language Models</span>
+                </a>
+                <br>
+                <strong>Gaurav R. Ghosal</strong>, <a href="https://pratyushmaini.github.io/">Pratyush Maini</a>, <a href="https://www.cs.cmu.edu/~aditirag">Aditi Raghunathan</a>
+                <br>
+                <em>COLM Workshop on Human-Centered Privacy and Security for Language Models (HAIPS)</em>, 2026 &nbsp;<strong style="color:red;">(Spotlight Talk, Best Paper Award)</strong>
+                <p>Removing specific training data from an LLM is hard because the contributions of different sources become entangled in its weights. We propose <em>NULLs</em> (Natively Unlearnable LLMs), which train a shared backbone alongside a pool of sparsely activated &ldquo;sink&rdquo; neurons: knowledge specific to a source concentrates in its sinks, while knowledge shared across sources accumulates in the backbone. A source can then be unlearned at deployment simply by switching off its sinks, with no gradient updates. NULLs scales to treating each of Wikipedia's ~6M articles as a separate source, closely matches retraining from scratch, and resists adversarial extraction and relearning.</p>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:20%;vertical-align:middle">
+                <img src="images/EarlyExposureFig.png" alt="Three-stage setup: pretraining, post-training for capability X, then a downstream user fine-tunes for task Y. Is X retained?" width="280" height="71">
+              </td>
+              <td style="padding:8px;width:80%;vertical-align:middle">
+                <a href="https://arxiv.org/abs/2605.12705">
+                  <span class="papertitle">Early Data Exposure Improves Robustness to Subsequent Fine-Tuning</span>
+                </a>
+                <br>
+                <a href="https://lawrencefeng17.github.io/">Lawrence Feng</a>, <strong>Gaurav R. Ghosal</strong>, <a href="https://sprin.xyz/">Jacob Mitchell Springer</a>, <a href="https://fjzzq2002.github.io/">Ziqian Zhong</a>, <a href="https://www.cs.cmu.edu/~aditirag">Aditi Raghunathan</a>
+                <br>
+                <em>Conference on Language Modeling</em>, 2026
+                <p>How can we train models whose capabilities survive later fine-tuning? Rather than mitigating forgetting after the fact, we study how the way a capability is first acquired shapes how robustly it is retained. In a controlled three-stage pipeline (pretraining, post-training, then downstream fine-tuning), we find that recipes that look equivalent right after post-training can retain the capability very differently, and that <em>early exposure</em>, mixing post-training data into pretraining, consistently improves the trade-off between retained and downstream performance.</p>
+                <p> <a href="https://ar-forum.github.io/earlyexposure-website/">[Project Website]</a></p>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:20%;vertical-align:middle">
                 <img src="images/MemSinksFig.png" alt="memsinks" width="280" height="150">
               </td>
               <td style="padding:8px;width:80%;vertical-align:middle">
