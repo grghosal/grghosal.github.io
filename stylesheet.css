@@ -140,3 +140,33 @@ span.highlight {
     display: inline-block;
     border-radius: 10px;
 }
+
+/* Paper thumbnails: always keep each figure's own proportions, and shrink with the page
+   on narrower windows so the text beside them keeps the same share of the row */
+img.thumb {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Phones: stack every row of the papers table (thumbnail above text) at full width */
+@media (max-width: 700px) {
+  table.papers,
+  table.papers > tbody,
+  table.papers > tbody > tr,
+  table.papers > tbody > tr > td {
+    display: block;
+    width: auto !important;
+  }
+  table.papers > tbody > tr > td {
+    padding: 6px 4px !important;
+  }
+  table.papers > tbody > tr {
+    margin-bottom: 18px;
+  }
+  img.thumb {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}

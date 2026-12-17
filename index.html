@@ -13,7 +13,7 @@
   </head>
 
   <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+    <table style="width:100%;max-width:960px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
       <tr style="padding:0px">
         <td style="padding:0px">
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
@@ -46,44 +46,44 @@
               </td>
             </tr>
           </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;" class="papers"><tbody>
             <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <img src="images/ChangingWorldFig.png" alt="Facts seen in chronological versus shuffled order lead to different learned representations, and so to different effects of a later edit" width="280" height="124">
+              <td style="padding:16px;width:41%;vertical-align:middle">
+                <a href="images/ChangingWorldFig.png"><img class="thumb" src="images/ChangingWorldFig.png" alt="Facts seen in chronological versus shuffled order lead to different learned representations, and so to different effects of a later edit" width="360" height="159"></a>
               </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
+              <td style="padding:8px;width:59%;vertical-align:middle">
                 <a href="https://arxiv.org/abs/2612.10737">
                   <span class="papertitle">What Does a Model Learn from a Changing World?</span>
                 </a>
                 <br>
                 <strong>Gaurav R. Ghosal</strong>, <a href="https://www.cs.cmu.edu/~aditirag">Aditi Raghunathan</a>
                 <br>
-                <em>arXiv preprint</em>, 2026
+                <em>International Conference on Learning Representations</em>, 2027
                 <p>Many facts a model memorizes change over time in predictable ways: some stay constant (persistence), some evolve in a fixed sequence (succession), and some change together (co-movement). We study how seeing facts change during training shapes a model's <em>factual world model</em>, the regularities it preserves when it is later updated. The order of observation matters: in chronological order, models learn succession, but an update to one fact spreads little to related facts; with shuffled data, as in standard pretraining, models instead learn co-movement, so an update to one fact spreads to the others that change with it.</p>
               </td>
             </tr>
 
             <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <img src="images/NULLsFig.png" alt="NULLs overview: during training, source-specific knowledge goes to sink neurons; at deployment, a source is unlearned by switching off its sink" width="280" height="77">
+              <td style="padding:16px;width:41%;vertical-align:middle">
+                <a href="images/NULLsFig.png"><img class="thumb" src="images/NULLsFig.png" alt="NULLs overview: during training, source-specific knowledge goes to sink neurons; at deployment, a source is unlearned by switching off its sink" width="360" height="99"></a>
               </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
+              <td style="padding:8px;width:59%;vertical-align:middle">
                 <a href="https://arxiv.org/abs/2606.13873">
                   <span class="papertitle">Natively Unlearnable Large Language Models</span>
                 </a>
                 <br>
                 <strong>Gaurav R. Ghosal</strong>, <a href="https://pratyushmaini.github.io/">Pratyush Maini</a>, <a href="https://www.cs.cmu.edu/~aditirag">Aditi Raghunathan</a>
                 <br>
-                <em>COLM Workshop on Human-Centered Privacy and Security for Language Models (HAIPS)</em>, 2026 &nbsp;<strong style="color:red;">(Spotlight Talk, Best Paper Award)</strong>
+                <em>COLM Workshop on Human-Centered Privacy and Security for Language Models (HAIPS)</em>, 2026 <strong style="color:red;">(Spotlight Talk, Best Paper Award)</strong>
                 <p>Removing specific training data from an LLM is hard because the contributions of different sources become entangled in its weights. We propose <em>NULLs</em> (Natively Unlearnable LLMs), which train a shared backbone alongside a pool of sparsely activated &ldquo;sink&rdquo; neurons: knowledge specific to a source concentrates in its sinks, while knowledge shared across sources accumulates in the backbone. A source can then be unlearned at deployment simply by switching off its sinks, with no gradient updates. NULLs scales to treating each of Wikipedia's ~6M articles as a separate source, closely matches retraining from scratch, and resists adversarial extraction and relearning.</p>
               </td>
             </tr>
 
             <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <img src="images/EarlyExposureFig.png" alt="Three-stage setup: pretraining, post-training for capability X, then a downstream user fine-tunes for task Y. Is X retained?" width="280" height="71">
+              <td style="padding:16px;width:41%;vertical-align:middle">
+                <a href="images/EarlyExposureFig.png"><img class="thumb" src="images/EarlyExposureFig.png" alt="Three-stage setup: pretraining, post-training for capability X, then a downstream user fine-tunes for task Y. Is X retained?" width="360" height="92"></a>
               </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
+              <td style="padding:8px;width:59%;vertical-align:middle">
                 <a href="https://arxiv.org/abs/2605.12705">
                   <span class="papertitle">Early Data Exposure Improves Robustness to Subsequent Fine-Tuning</span>
                 </a>
@@ -97,10 +97,10 @@
             </tr>
 
             <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <img src="images/MemSinksFig.png" alt="memsinks" width="280" height="150">
+              <td style="padding:16px;width:41%;vertical-align:middle">
+                <a href="images/MemSinksFig.png"><img class="thumb" src="images/MemSinksFig.png" alt="memsinks" width="360" height="181"></a>
               </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
+              <td style="padding:8px;width:59%;vertical-align:middle">
                 <a href="https://arxiv.org/abs/2507.09937">
                   <span class="papertitle">Memorization Sinks: Isolating Memorization during LLM Training
                   </span>
@@ -115,10 +115,10 @@
             </tr>
 
             <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <img src="images/UnderstandingFinetuningForFactualKnowledgeExtracton.png" alt="ftknowlkedgeextraction" width="280" height="200">
+              <td style="padding:16px;width:41%;vertical-align:middle">
+                <a href="images/UnderstandingFinetuningForFactualKnowledgeExtracton.png"><img class="thumb" src="images/UnderstandingFinetuningForFactualKnowledgeExtracton.png" alt="ftknowlkedgeextraction" width="360" height="259"></a>
               </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
+              <td style="padding:8px;width:59%;vertical-align:middle">
                 <a href="https://arxiv.org/abs/2406.14785">
                   <span class="papertitle">Understanding Finetuning for Factual Knowledge Extraction</span>
                 </a>
@@ -130,10 +130,10 @@
               </td>
             </tr>
             <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <img src="images/ContextualReliability.png" alt="ftknowlkedgeextraction" width="275" height="125">
+              <td style="padding:16px;width:41%;vertical-align:middle">
+                <a href="images/ContextualReliability.png"><img class="thumb" src="images/ContextualReliability.png" alt="ftknowlkedgeextraction" width="360" height="146"></a>
               </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
+              <td style="padding:8px;width:59%;vertical-align:middle">
                 <a href="https://arxiv.org/abs/2307.10026">
                   <span class="papertitle">Contextual Reliability: When Different Features Matter in Different
                     Contexts</span>
@@ -146,10 +146,10 @@
               </td>
             </tr>
             <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <img src="images/FigureV7.png" alt="ftknowlkedgeextraction" width="270" height="150">
+              <td style="padding:16px;width:41%;vertical-align:middle">
+                <a href="images/FigureV7.png"><img class="thumb" src="images/FigureV7.png" alt="ftknowlkedgeextraction" width="360" height="182"></a>
               </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
+              <td style="padding:8px;width:59%;vertical-align:middle">
                 <a href="https://arxiv.org/abs/2208.10687">
                   <span class="papertitle">The Effect of Modeling Human Rationality Level on Learning Rewards from Multiple Feedback Types</span>
                 </a>
